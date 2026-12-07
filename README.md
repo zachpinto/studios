@@ -2,6 +2,8 @@
 
 An interactive map of Hollywood's studios, their film labels, TV networks and streamers, and their biggest titles.
 
+https://www.zachpinto.com/studios/#all
+
 ## Deploying on GitHub Pages
 
 1. Create a new repository on GitHub.
